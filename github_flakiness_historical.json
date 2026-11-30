@@ -1,5 +1,5 @@
 {
-  "analysis_date": "2026-11-29T22:10:05.841515+00:00",
+  "analysis_date": "2026-11-30T10:12:13.905459+00:00",
   "repos": [
     "RedHatInsights/insights-results-aggregator",
     "RedHatInsights/insights-results-aggregator-cleaner",
@@ -21,8 +21,8 @@
   ],
   "days_analyzed": 90,
   "date_range": {
-    "from": "2026-08-31T22:10:05.785577+00:00",
-    "to": "2026-11-29T22:10:05.841515+00:00"
+    "from": "2026-09-01T10:12:13.865204+00:00",
+    "to": "2026-11-30T10:12:13.905459+00:00"
   },
   "overall_summary": {
     "total_repos": 17,
@@ -1037,30 +1037,6 @@
           "update_branch_count": 0,
           "total_retests": 0,
           "url": "https://github.com/RedHatInsights/insights-results-aggregator/pull/2708"
-        },
-        {
-          "repository": "RedHatInsights/insights-results-aggregator",
-          "pr_number": 2705,
-          "title": "[CCXDEV-16662] conf: set DEBUG=false by default",
-          "merged_at": "2026-09-01T06:58:29Z",
-          "user": "juandspy",
-          "total_commits": 3,
-          "retest_comments": 1,
-          "update_branch_count": 0,
-          "total_retests": 1,
-          "url": "https://github.com/RedHatInsights/insights-results-aggregator/pull/2705"
-        },
-        {
-          "repository": "RedHatInsights/insights-results-aggregator",
-          "pr_number": 2706,
-          "title": "chore(deps): update go dependencies",
-          "merged_at": "2026-09-01T04:01:46Z",
-          "user": "red-hat-konflux[bot]",
-          "total_commits": 1,
-          "retest_comments": 0,
-          "update_branch_count": 0,
-          "total_retests": 0,
-          "url": "https://github.com/RedHatInsights/insights-results-aggregator/pull/2706"
         }
       ],
       "summary": {
@@ -1077,6 +1053,30 @@
     },
     "RedHatInsights/insights-results-aggregator-cleaner": {
       "prs": [
+        {
+          "repository": "RedHatInsights/insights-results-aggregator-cleaner",
+          "pr_number": 1166,
+          "title": "fix(deps): update module github.com/redhatinsights/insights-operator-utils to v1.29.0",
+          "merged_at": "2026-11-30T01:01:56Z",
+          "user": "red-hat-konflux[bot]",
+          "total_commits": 1,
+          "retest_comments": 0,
+          "update_branch_count": 0,
+          "total_retests": 0,
+          "url": "https://github.com/RedHatInsights/insights-results-aggregator-cleaner/pull/1166"
+        },
+        {
+          "repository": "RedHatInsights/insights-results-aggregator-cleaner",
+          "pr_number": 1167,
+          "title": "chore(deps): update pre-commit hook renovatebot/pre-commit-hooks to v45",
+          "merged_at": "2026-11-30T00:53:07Z",
+          "user": "red-hat-konflux[bot]",
+          "total_commits": 1,
+          "retest_comments": 0,
+          "update_branch_count": 0,
+          "total_retests": 0,
+          "url": "https://github.com/RedHatInsights/insights-results-aggregator-cleaner/pull/1167"
+        },
         {
           "repository": "RedHatInsights/insights-results-aggregator-cleaner",
           "pr_number": 1165,
@@ -2648,18 +2648,6 @@
           "update_branch_count": 0,
           "total_retests": 0,
           "url": "https://github.com/RedHatInsights/insights-results-aggregator-cleaner/pull/1032"
-        },
-        {
-          "repository": "RedHatInsights/insights-results-aggregator-cleaner",
-          "pr_number": 1030,
-          "title": "chore(deps): update go dependencies",
-          "merged_at": "2026-09-01T02:12:34Z",
-          "user": "red-hat-konflux[bot]",
-          "total_commits": 1,
-          "retest_comments": 0,
-          "update_branch_count": 0,
-          "total_retests": 0,
-          "url": "https://github.com/RedHatInsights/insights-results-aggregator-cleaner/pull/1030"
         }
       ],
       "summary": {
@@ -2676,6 +2664,30 @@
     },
     "RedHatInsights/insights-results-aggregator-exporter": {
       "prs": [
+        {
+          "repository": "RedHatInsights/insights-results-aggregator-exporter",
+          "pr_number": 1046,
+          "title": "fix(deps): update module github.com/redhatinsights/insights-operator-utils to v1.29.0",
+          "merged_at": "2026-11-30T00:55:59Z",
+          "user": "red-hat-konflux[bot]",
+          "total_commits": 1,
+          "retest_comments": 0,
+          "update_branch_count": 0,
+          "total_retests": 0,
+          "url": "https://github.com/RedHatInsights/insights-results-aggregator-exporter/pull/1046"
+        },
+        {
+          "repository": "RedHatInsights/insights-results-aggregator-exporter",
+          "pr_number": 1047,
+          "title": "chore(deps): update pre-commit hook renovatebot/pre-commit-hooks to v45",
+          "merged_at": "2026-11-30T00:45:42Z",
+          "user": "red-hat-konflux[bot]",
+          "total_commits": 1,
+          "retest_comments": 0,
+          "update_branch_count": 0,
+          "total_retests": 0,
+          "url": "https://github.com/RedHatInsights/insights-results-aggregator-exporter/pull/1047"
+        },
         {
           "repository": "RedHatInsights/insights-results-aggregator-exporter",
           "pr_number": 1044,
@@ -4227,6 +4239,42 @@
     },
     "RedHatInsights/insights-results-aggregator-mock": {
       "prs": [
+        {
+          "repository": "RedHatInsights/insights-results-aggregator-mock",
+          "pr_number": 987,
+          "title": "Update registry.access.redhat.com/ubi8/ubi-minimal Docker tag to v8.10-1795998166",
+          "merged_at": "2026-11-30T04:33:15Z",
+          "user": "red-hat-konflux[bot]",
+          "total_commits": 1,
+          "retest_comments": 0,
+          "update_branch_count": 0,
+          "total_retests": 0,
+          "url": "https://github.com/RedHatInsights/insights-results-aggregator-mock/pull/987"
+        },
+        {
+          "repository": "RedHatInsights/insights-results-aggregator-mock",
+          "pr_number": 986,
+          "title": "Update pre-commit hook renovatebot/pre-commit-hooks to v45",
+          "merged_at": "2026-11-30T00:42:09Z",
+          "user": "red-hat-konflux[bot]",
+          "total_commits": 1,
+          "retest_comments": 0,
+          "update_branch_count": 0,
+          "total_retests": 0,
+          "url": "https://github.com/RedHatInsights/insights-results-aggregator-mock/pull/986"
+        },
+        {
+          "repository": "RedHatInsights/insights-results-aggregator-mock",
+          "pr_number": 985,
+          "title": "Update module github.com/RedHatInsights/insights-operator-utils to v1.29.0",
+          "merged_at": "2026-11-30T00:40:43Z",
+          "user": "red-hat-konflux[bot]",
+          "total_commits": 1,
+          "retest_comments": 0,
+          "update_branch_count": 0,
+          "total_retests": 0,
+          "url": "https://github.com/RedHatInsights/insights-results-aggregator-mock/pull/985"
+        },
         {
           "repository": "RedHatInsights/insights-results-aggregator-mock",
           "pr_number": 984,
@@ -6026,30 +6074,6 @@
           "update_branch_count": 0,
           "total_retests": 0,
           "url": "https://github.com/RedHatInsights/insights-results-aggregator-mock/pull/828"
-        },
-        {
-          "repository": "RedHatInsights/insights-results-aggregator-mock",
-          "pr_number": 827,
-          "title": "Update Go dependencies",
-          "merged_at": "2026-09-01T01:17:45Z",
-          "user": "red-hat-konflux[bot]",
-          "total_commits": 1,
-          "retest_comments": 0,
-          "update_branch_count": 0,
-          "total_retests": 0,
-          "url": "https://github.com/RedHatInsights/insights-results-aggregator-mock/pull/827"
-        },
-        {
-          "repository": "RedHatInsights/insights-results-aggregator-mock",
-          "pr_number": 826,
-          "title": "Update registry.access.redhat.com/ubi8/ubi-minimal Docker tag to v8.10-1788165882",
-          "merged_at": "2026-09-01T01:17:04Z",
-          "user": "red-hat-konflux[bot]",
-          "total_commits": 1,
-          "retest_comments": 0,
-          "update_branch_count": 0,
-          "total_retests": 0,
-          "url": "https://github.com/RedHatInsights/insights-results-aggregator-mock/pull/826"
         }
       ],
       "summary": {
@@ -6066,6 +6090,18 @@
     },
     "RedHatInsights/insights-ccx-messaging": {
       "prs": [
+        {
+          "repository": "RedHatInsights/insights-ccx-messaging",
+          "pr_number": 1057,
+          "title": "chore(deps): update pre-commit hook renovatebot/pre-commit-hooks to v45",
+          "merged_at": "2026-11-30T00:55:50Z",
+          "user": "red-hat-konflux[bot]",
+          "total_commits": 1,
+          "retest_comments": 0,
+          "update_branch_count": 0,
+          "total_retests": 0,
+          "url": "https://github.com/RedHatInsights/insights-ccx-messaging/pull/1057"
+        },
         {
           "repository": "RedHatInsights/insights-ccx-messaging",
           "pr_number": 1056,
@@ -7644,6 +7680,18 @@
     },
     "RedHatInsights/insights-content-template-renderer": {
       "prs": [
+        {
+          "repository": "RedHatInsights/insights-content-template-renderer",
+          "pr_number": 737,
+          "title": "Update pre-commit hook renovatebot/pre-commit-hooks to v45",
+          "merged_at": "2026-11-30T01:04:09Z",
+          "user": "red-hat-konflux[bot]",
+          "total_commits": 1,
+          "retest_comments": 0,
+          "update_branch_count": 0,
+          "total_retests": 0,
+          "url": "https://github.com/RedHatInsights/insights-content-template-renderer/pull/737"
+        },
         {
           "repository": "RedHatInsights/insights-content-template-renderer",
           "pr_number": 736,
@@ -9347,18 +9395,6 @@
           "update_branch_count": 0,
           "total_retests": 0,
           "url": "https://github.com/RedHatInsights/insights-content-template-renderer/pull/589"
-        },
-        {
-          "repository": "RedHatInsights/insights-content-template-renderer",
-          "pr_number": 588,
-          "title": "Update Python dependencies",
-          "merged_at": "2026-09-01T03:43:25Z",
-          "user": "red-hat-konflux[bot]",
-          "total_commits": 1,
-          "retest_comments": 0,
-          "update_branch_count": 0,
-          "total_retests": 0,
-          "url": "https://github.com/RedHatInsights/insights-content-template-renderer/pull/588"
         }
       ],
       "summary": {
@@ -9462,6 +9498,30 @@
     },
     "RedHatInsights/insights-operator-gathering-conditions-service": {
       "prs": [
+        {
+          "repository": "RedHatInsights/insights-operator-gathering-conditions-service",
+          "pr_number": 1106,
+          "title": "fix(deps): update module github.com/redhatinsights/insights-operator-utils to v1.29.0",
+          "merged_at": "2026-11-30T00:58:15Z",
+          "user": "red-hat-konflux[bot]",
+          "total_commits": 1,
+          "retest_comments": 0,
+          "update_branch_count": 0,
+          "total_retests": 0,
+          "url": "https://github.com/RedHatInsights/insights-operator-gathering-conditions-service/pull/1106"
+        },
+        {
+          "repository": "RedHatInsights/insights-operator-gathering-conditions-service",
+          "pr_number": 1107,
+          "title": "chore(deps): update pre-commit hook renovatebot/pre-commit-hooks to v45",
+          "merged_at": "2026-11-30T00:51:07Z",
+          "user": "red-hat-konflux[bot]",
+          "total_commits": 1,
+          "retest_comments": 0,
+          "update_branch_count": 0,
+          "total_retests": 0,
+          "url": "https://github.com/RedHatInsights/insights-operator-gathering-conditions-service/pull/1107"
+        },
         {
           "repository": "RedHatInsights/insights-operator-gathering-conditions-service",
           "pr_number": 1105,
@@ -10949,18 +11009,6 @@
           "update_branch_count": 0,
           "total_retests": 0,
           "url": "https://github.com/RedHatInsights/insights-operator-gathering-conditions-service/pull/980"
-        },
-        {
-          "repository": "RedHatInsights/insights-operator-gathering-conditions-service",
-          "pr_number": 978,
-          "title": "chore(deps): update module github.com/prometheus/procfs to v0.22.0",
-          "merged_at": "2026-09-01T02:49:02Z",
-          "user": "red-hat-konflux[bot]",
-          "total_commits": 1,
-          "retest_comments": 0,
-          "update_branch_count": 0,
-          "total_retests": 0,
-          "url": "https://github.com/RedHatInsights/insights-operator-gathering-conditions-service/pull/978"
         }
       ],
       "summary": {
@@ -10977,6 +11025,18 @@
     },
     "RedHatInsights/insights-operator-utils": {
       "prs": [
+        {
+          "repository": "RedHatInsights/insights-operator-utils",
+          "pr_number": 1349,
+          "title": "chore(deps): update pre-commit hook renovatebot/pre-commit-hooks to v45",
+          "merged_at": "2026-11-30T00:42:30Z",
+          "user": "red-hat-konflux[bot]",
+          "total_commits": 1,
+          "retest_comments": 0,
+          "update_branch_count": 0,
+          "total_retests": 0,
+          "url": "https://github.com/RedHatInsights/insights-operator-utils/pull/1349"
+        },
         {
           "repository": "RedHatInsights/insights-operator-utils",
           "pr_number": 1348,
@@ -12704,18 +12764,6 @@
           "update_branch_count": 0,
           "total_retests": 0,
           "url": "https://github.com/RedHatInsights/insights-operator-utils/pull/1202"
-        },
-        {
-          "repository": "RedHatInsights/insights-operator-utils",
-          "pr_number": 1200,
-          "title": "fix(deps): update go dependencies",
-          "merged_at": "2026-09-01T02:18:03Z",
-          "user": "red-hat-konflux[bot]",
-          "total_commits": 1,
-          "retest_comments": 0,
-          "update_branch_count": 0,
-          "total_retests": 0,
-          "url": "https://github.com/RedHatInsights/insights-operator-utils/pull/1200"
         }
       ],
       "summary": {
@@ -12999,6 +13047,18 @@
     },
     "RedHatInsights/ccx-notification-writer": {
       "prs": [
+        {
+          "repository": "RedHatInsights/ccx-notification-writer",
+          "pr_number": 1016,
+          "title": "fix(deps): update module github.com/redhatinsights/insights-operator-utils to v1.29.0",
+          "merged_at": "2026-11-30T01:22:09Z",
+          "user": "red-hat-konflux[bot]",
+          "total_commits": 1,
+          "retest_comments": 0,
+          "update_branch_count": 0,
+          "total_retests": 0,
+          "url": "https://github.com/RedHatInsights/ccx-notification-writer/pull/1016"
+        },
         {
           "repository": "RedHatInsights/ccx-notification-writer",
           "pr_number": 1015,
@@ -13646,18 +13706,6 @@
           "update_branch_count": 0,
           "total_retests": 0,
           "url": "https://github.com/RedHatInsights/ccx-notification-writer/pull/956"
-        },
-        {
-          "repository": "RedHatInsights/ccx-notification-writer",
-          "pr_number": 954,
-          "title": "chore(deps): update go dependencies",
-          "merged_at": "2026-09-01T07:08:59Z",
-          "user": "red-hat-konflux[bot]",
-          "total_commits": 1,
-          "retest_comments": 0,
-          "update_branch_count": 0,
-          "total_retests": 0,
-          "url": "https://github.com/RedHatInsights/ccx-notification-writer/pull/954"
         }
       ],
       "summary": {
@@ -14312,18 +14360,6 @@
           "update_branch_count": 0,
           "total_retests": 0,
           "url": "https://github.com/RedHatInsights/parquet-factory/pull/337"
-        },
-        {
-          "repository": "RedHatInsights/parquet-factory",
-          "pr_number": 335,
-          "title": "chore(deps): update pre-commit hooks",
-          "merged_at": "2026-09-01T08:51:21Z",
-          "user": "red-hat-konflux[bot]",
-          "total_commits": 1,
-          "retest_comments": 0,
-          "update_branch_count": 0,
-          "total_retests": 0,
-          "url": "https://github.com/RedHatInsights/parquet-factory/pull/335"
         }
       ],
       "summary": {
@@ -15380,14 +15416,14 @@
       }
     }
   },
-  "last_updated": "2026-11-29T22:10:05.841515+00:00",
-  "cutoff_date": "2026-08-31T22:10:05.785577+00:00",
+  "last_updated": "2026-11-30T10:12:13.905459+00:00",
+  "cutoff_date": "2026-09-01T10:12:13.865204+00:00",
   "summary": {
-    "total_prs": 1257,
-    "total_retests": 46,
-    "prs_with_retests": 40,
-    "retest_rate": 3.182179793158314,
-    "retest_comments": 28,
+    "total_prs": 1260,
+    "total_retests": 45,
+    "prs_with_retests": 39,
+    "retest_rate": 3.0952380952380953,
+    "retest_comments": 27,
     "update_branch_actions": 18
   }
 }
