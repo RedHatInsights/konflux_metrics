@@ -1,5 +1,5 @@
 {
-  "analysis_date": "2026-11-30T09:18:10.096930",
+  "analysis_date": "2026-11-30T21:12:38.313834",
   "repos": [
     "RedHatInsights/insights-results-aggregator",
     "RedHatInsights/insights-results-aggregator-cleaner",
@@ -21,22 +21,22 @@
   ],
   "days_analyzed": 7,
   "date_range": {
-    "from": "2026-11-23T09:16:06.818318+00:00",
-    "to": "2026-11-30T09:18:10.096950"
+    "from": "2026-11-23T21:10:32.503564+00:00",
+    "to": "2026-11-30T21:12:38.313851"
   },
   "overall_summary": {
     "total_repos": 17,
-    "total_prs_analyzed": 80,
-    "total_commits": 80,
-    "total_retests": 0,
-    "retest_comments": 0,
+    "total_prs_analyzed": 81,
+    "total_commits": 82,
+    "total_retests": 1,
+    "retest_comments": 1,
     "update_branch_actions": 0,
-    "prs_with_retests": 0,
-    "prs_with_lte_1_retest": 80,
+    "prs_with_retests": 1,
+    "prs_with_lte_1_retest": 81,
     "prs_with_lte_1_retest_percentage": 100.0,
-    "pr_retest_rate": 0.0,
-    "avg_retests_per_pr": 0.0,
-    "avg_retests_per_commit": 0.0,
+    "pr_retest_rate": 1.2345679012345678,
+    "avg_retests_per_pr": 0.012345679012345678,
+    "avg_retests_per_commit": 0.012195121951219513,
     "combined_weighted_lte_1_retest_percentage": 100.0
   },
   "repositories": {
@@ -1089,17 +1089,30 @@
       }
     },
     "RedHatInsights/ccx-notification-service": {
-      "prs": [],
+      "prs": [
+        {
+          "repository": "RedHatInsights/ccx-notification-service",
+          "pr_number": 1298,
+          "title": "[CCXDEV-16563] provide aggregator database credentials which are already existing in our namespaces",
+          "merged_at": "2026-11-30T17:52:32Z",
+          "user": "Bee-lee",
+          "total_commits": 2,
+          "retest_comments": 1,
+          "update_branch_count": 0,
+          "total_retests": 1,
+          "url": "https://github.com/RedHatInsights/ccx-notification-service/pull/1298"
+        }
+      ],
       "summary": {
-        "total_prs_analyzed": 0,
-        "total_commits": 0,
-        "total_retests": 0,
-        "retest_comments": 0,
+        "total_prs_analyzed": 1,
+        "total_commits": 2,
+        "total_retests": 1,
+        "retest_comments": 1,
         "update_branch_actions": 0,
-        "prs_with_retests": 0,
-        "pr_retest_rate": 0,
-        "avg_retests_per_pr": 0,
-        "avg_retests_per_commit": 0
+        "prs_with_retests": 1,
+        "pr_retest_rate": 100.0,
+        "avg_retests_per_pr": 1.0,
+        "avg_retests_per_commit": 0.5
       }
     },
     "RedHatInsights/ccx-notification-writer": {
