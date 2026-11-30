@@ -1,5 +1,5 @@
 {
-  "analysis_date": "2026-11-30T10:12:13.905459+00:00",
+  "analysis_date": "2026-11-30T22:12:27.313274+00:00",
   "repos": [
     "RedHatInsights/insights-results-aggregator",
     "RedHatInsights/insights-results-aggregator-cleaner",
@@ -21,8 +21,8 @@
   ],
   "days_analyzed": 90,
   "date_range": {
-    "from": "2026-09-01T10:12:13.865204+00:00",
-    "to": "2026-11-30T10:12:13.905459+00:00"
+    "from": "2026-09-01T22:12:27.257924+00:00",
+    "to": "2026-11-30T22:12:27.313274+00:00"
   },
   "overall_summary": {
     "total_repos": 17,
@@ -6062,18 +6062,6 @@
           "update_branch_count": 0,
           "total_retests": 0,
           "url": "https://github.com/RedHatInsights/insights-results-aggregator-mock/pull/830"
-        },
-        {
-          "repository": "RedHatInsights/insights-results-aggregator-mock",
-          "pr_number": 828,
-          "title": "Update registry.access.redhat.com/ubi8/ubi-minimal Docker tag to v8.10-1788246577",
-          "merged_at": "2026-09-01T10:34:20Z",
-          "user": "red-hat-konflux[bot]",
-          "total_commits": 1,
-          "retest_comments": 0,
-          "update_branch_count": 0,
-          "total_retests": 0,
-          "url": "https://github.com/RedHatInsights/insights-results-aggregator-mock/pull/828"
         }
       ],
       "summary": {
@@ -12782,6 +12770,18 @@
       "prs": [
         {
           "repository": "RedHatInsights/ccx-notification-service",
+          "pr_number": 1298,
+          "title": "[CCXDEV-16563] provide aggregator database credentials which are already existing in our namespaces",
+          "merged_at": "2026-11-30T17:52:32Z",
+          "user": "Bee-lee",
+          "total_commits": 2,
+          "retest_comments": 1,
+          "update_branch_count": 0,
+          "total_retests": 1,
+          "url": "https://github.com/RedHatInsights/ccx-notification-service/pull/1298"
+        },
+        {
+          "repository": "RedHatInsights/ccx-notification-service",
           "pr_number": 1297,
           "title": "chore(sync): synced file(s) with RedHatInsights/processing-tools",
           "merged_at": "2026-11-13T02:31:52Z",
@@ -14348,18 +14348,6 @@
           "update_branch_count": 0,
           "total_retests": 0,
           "url": "https://github.com/RedHatInsights/parquet-factory/pull/338"
-        },
-        {
-          "repository": "RedHatInsights/parquet-factory",
-          "pr_number": 337,
-          "title": "chore(deps): update pre-commit hooks",
-          "merged_at": "2026-09-01T10:25:19Z",
-          "user": "red-hat-konflux[bot]",
-          "total_commits": 1,
-          "retest_comments": 0,
-          "update_branch_count": 0,
-          "total_retests": 0,
-          "url": "https://github.com/RedHatInsights/parquet-factory/pull/337"
         }
       ],
       "summary": {
@@ -15416,14 +15404,14 @@
       }
     }
   },
-  "last_updated": "2026-11-30T10:12:13.905459+00:00",
-  "cutoff_date": "2026-09-01T10:12:13.865204+00:00",
+  "last_updated": "2026-11-30T22:12:27.313274+00:00",
+  "cutoff_date": "2026-09-01T22:12:27.257924+00:00",
   "summary": {
-    "total_prs": 1260,
-    "total_retests": 45,
-    "prs_with_retests": 39,
-    "retest_rate": 3.0952380952380953,
-    "retest_comments": 27,
+    "total_prs": 1259,
+    "total_retests": 46,
+    "prs_with_retests": 40,
+    "retest_rate": 3.177124702144559,
+    "retest_comments": 28,
     "update_branch_actions": 18
   }
 }
